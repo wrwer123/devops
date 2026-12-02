@@ -1,2 +1,11 @@
 week04/backups/
 week04/restore-check/
+
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
