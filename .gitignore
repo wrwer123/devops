@@ -1,6 +1,8 @@
 week04/backups/
 week04/restore-check/
 
+# Environment variables
+.env
 
 # Python virtual environment
 .venv/
